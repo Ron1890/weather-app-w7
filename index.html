@@ -3,26 +3,32 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+<script src="https://cdn.jsdelivr.net/npm/axios@1.6.7/dist/axios.min.js"></script>
     <title>weather-app-homerw-w7</title>
 <link rel="stylesheet" href="src/index.css">
 </head>
 <body>
     <div class="app-container">
     <header>
-    <form>
-        <input type="search"placeholder="Enter a city" required/> 
-        <input type="submit" value="search">
+   <form id="search-form">
+  <input type="search" placeholder="Enter a city" required class="search-form-input" id="search-form-input" />
+  <input type="submit" value="Search" class="search-form-button" />
+</form>
     </header>
-<main>
+<main class="weather-details">
    <div>
-    <h1>Trento</h1>
-    <p>
+    <h1 class="weather-city" id="weather-city">Trento</h1>
+    <br />
+    <p class="weather-app-par">
         Tuesday 14:40, scattered clouds
         <br />
-        Humidity: 64%, Wind: 3.13Km/h
+        Humidity: <strong>64%</strong>, Wind: <strong>3.13Km/h</strong>
     </p></div>
-    <div>
-    ⛅12°C
+    <div  class="right-text">
+    <div class="weather-app-icon">⛅</div> <div class="weather-app-temp">12</div><div class= celsius>°C</div>
     </div>
 </main>
 
@@ -32,5 +38,6 @@
         This project was coded by <a href="https://github.com/Ron1890">Veronica Dissegna</a>
     </footer>
     </div>
+    <script src="src/index.js></script>
 </body>
 </html>
