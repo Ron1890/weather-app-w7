@@ -1,44 +1,48 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-   <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
-<script src="https://cdn.jsdelivr.net/npm/axios@1.6.7/dist/axios.min.js"></script>
-    <title>weather-app-homerw-w7</title>
-<link rel="stylesheet" href="src/index.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Weather App</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="src/index.css" />
+  <script src="https://cdn.jsdelivr.net/npm/axios@1.6.7/dist/axios.min.js"></script>
 </head>
 <body>
-    <div class="app-container">
+  <div class="app-container">
     <header>
-   <form id="search-form">
-  <input type="search" placeholder="Enter a city" required class="search-form-input" id="search-form-input" />
-  <input type="submit" value="Search" class="search-form-button" />
-</form>
+      <form id="search-form">
+        <input type="search" placeholder="Enter a city" required class="search-form-input" id="search-form-input" />
+        <input type="submit" value="Search" class="search-form-button" />
+      </form>
     </header>
-<main class="weather-details">
-   <div>
-    <h1 class="weather-city" id="weather-city"></h1>
-    <br />
-    <p class="weather-app-par">
-        <span id="time"></span>, <span id="weather-description">scattered clouds</span>
 
-        <br />
-        Humidity: <strong><span id="humidity"></span>%</strong>, Wind: <strong><span id= "wind"></span>Km/h</strong>
-    </p></div>
-    <div  class="right-text">
-    <div class="weather-app-icon">⛅</div> <div class="weather-app-temp"id="temperature"></div><div class= celsius>°C</div>
-    </div>
-</main>
+    <main class="weather-details">
+      <div>
+        <h1 class="weather-city" id="weather-city">City</h1>
+        <p class="weather-app-par">
+          <span id="time">Time</span>, <span id="weather-description">Description</span><br />
+          Humidity: <strong><span id="humidity">--</span>%</strong>,
+          Wind: <strong><span id="wind">--</span>Km/h</strong>
+        </p>
+      </div>
 
-
+      <div class="weather-info-right">
+        <div id="icon" class="weather-app-icon"></div>
+        <div class="weather-app-temp-container">
+          <span id="temperature" class="weather-app-temp">--</span>
+          <span class="celsius">°C</span>
+        </div>
+      </div>
+    </main>
 
     <footer>
-        This project was coded by <a href="https://github.com/Ron1890">Veronica Dissegna</a>
+      This project was coded by <a href="https://github.com/Ron1890" target="_blank">Veronica Dissegna</a>
     </footer>
-    </div>
-    <script src="src/index.js"></script>
+  </div>
+
+  <script src="src/index.js"></script>
 </body>
 </html>
